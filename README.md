@@ -71,7 +71,6 @@
 
 ## 🌟 Featured Work
 
-- 🔗 Portfolio: https://sayan9836.github.io/My_Portfolio/
 - 📊 Data-heavy dashboard systems
 - 🤖 AI-based sentiment analysis tool
 - 📱 IoT-connected mobile application
@@ -80,7 +79,6 @@
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/sayan-maity-8ba151220/
 - 💻 GitHub: https://github.com/Sayan9836
 - 📧 Email: sayanmaity631@gmail.com
 
