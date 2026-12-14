@@ -60,7 +60,7 @@
 
 ## 💼 Experience Highlights
 
-### 🏢 Software Developer @ Capital Compute
+### 🏢 Software Developer
 - Optimized GraphQL queries → **40% faster data fetching**
 - Built virtualized tables handling **15K+ rows efficiently**
 - Resolved **50+ production issues** (20 critical)
